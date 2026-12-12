@@ -18,7 +18,7 @@ int main(){
         cout << "Enter an integer: ";
         cin >> num;
     }
-    cout << "#Number of even numbers = " << even << endl;
-     cout << "#Number of odd numbers = " << odd << endl;
+    cout << "#Even numbers = " << even << endl;
+    cout << "#Odd numbers = " << odd << endl;
     return 0;
 }
